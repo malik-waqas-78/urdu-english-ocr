@@ -54,7 +54,7 @@ for (text, confidence), box in zip(predict(model, chars, crops), boxes):
     print(box, round(confidence, 2), text)
 ```
 
-A page takes about 20 s on a 4-core CPU and 25–35 s on an 8 GB Apple M1 (about 2.6 GB of memory).
+A page takes about 20 s on a 4-core CPU and 30–60 s on an 8 GB Apple M1 (about 3 GB of memory).
 Set `DEV=cpu` to skip the GPU, or lower `--canvas` if memory runs out.
 
 ## What the model is
