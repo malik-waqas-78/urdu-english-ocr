@@ -1,0 +1,7 @@
+torch
+easyocr==1.7.2
+numpy
+pillow
+opencv-python-headless
+rapidfuzz
+python-bidi

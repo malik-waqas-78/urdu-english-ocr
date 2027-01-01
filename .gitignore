@@ -1,0 +1,7 @@
+.venv/
+data/
+__pycache__/
+pairs.json
+*.jsonl
+*.jpg
+*.png
